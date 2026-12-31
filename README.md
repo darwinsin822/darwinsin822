@@ -1,4 +1,5 @@
 # 👋 Hola, soy Darwin Pinargote
+<img src="darwin.jpg" alt="Darwin Pinargote" width="220">
 
 **Mgtr. · Docente en Ecuador · Desarrollador Android y Linux**
 
