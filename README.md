@@ -1,9 +1,11 @@
 # 👋 Hola, soy Darwin Pinargote
 <img src="darwin.jpg" alt="Darwin Pinargote" width="220">
 
-**Mgtr. · Docente en Ecuador · Desarrollador Android y Linux**
+**Mgtr. en Inteligencia Artificial en la Educación (UNEMI) · Profesor de Lengua y Literatura · Desarrollador Android y Linux**
 
 Construyo aplicaciones de música para Android y herramientas de agentes de IA. Trabajo con Kotlin, Jetpack Compose y Linux Mint, y pruebo todo en hardware real antes de publicar.
+
+Docente desde 2010 y tutor de Noveno B en la Unidad Educativa Santa María de los Ángeles (Guayaquil), donde enseño Lengua y Literatura, Animación a la Lectura y Redacción. Esa experiencia en el aula es la que llevo a mis aplicaciones y a mis herramientas de agentes de IA para educación.
 
 ## 🚀 Proyectos destacados
 
