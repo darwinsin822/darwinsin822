@@ -1,7 +1,7 @@
 # 👋 Hola, soy Darwin Pinargote
 <img src="darwin.jpg" alt="Darwin Pinargote" width="220">
 
-**Magíster en Inteligencia Artificial en la Educación (UNEMI) · Profesor de Lengua y Literatura · Desarrollador Android y Linux**
+**Magíster en Inteligencia Artificial en la Educación (UNEMI) · Docente de segunda enseñanza en Lengua y Literatura · Desarrollador Android y Linux**
 
 Construyo aplicaciones de música para Android y herramientas de agentes de IA. Trabajo con Kotlin, Jetpack Compose y Linux Mint, y pruebo todo en hardware real antes de publicar.
 
